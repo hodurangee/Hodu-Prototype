@@ -1,0 +1,12 @@
+{
+  "name": "hodu-prototype",
+  "version": "0.1.0",
+  "private": true,
+  "description": "호두 나사 - 3D 나사 풀기 퍼즐",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "levels": "node tools/build-levels.js",
+    "web": "node tools/build-web.js",
+    "single": "node tools/build-single.js"
+  }
+}

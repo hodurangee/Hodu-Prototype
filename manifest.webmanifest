@@ -1,0 +1,16 @@
+{
+  "name": "호두 나사",
+  "short_name": "호두 나사",
+  "description": "3D 모형의 나사를 풀어 색깔 상자에 담는 퍼즐",
+  "lang": "ko",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#2c4a55",
+  "theme_color": "#2c4a55",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

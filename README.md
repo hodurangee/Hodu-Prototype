@@ -7,7 +7,7 @@ Steam 출시를 목표로 하는 게임 **Hodu**의 프로토타입 저장소입
 3D 모형을 돌려 가며 나사를 풀고, 같은 색 상자에 담는 퍼즐입니다. 스테이지는 100개입니다.
 
 ### 실행
-웹에서 바로 하기: https://hodurangee.github.io/hodu-prototype/ (`main`에 합쳐지면 자동으로 갱신)
+웹에서 바로 하기: https://hodurangee.github.io/Hodu-Prototype/ (`main`에 합쳐지면 자동으로 갱신)
 
 내려받아서 하려면 `index.html`을 브라우저로 열면 됩니다. 설치나 빌드, 인터넷 연결이 필요 없습니다.
 특정 스테이지로 바로 가려면 주소 뒤에 `?stage=42`처럼 붙입니다.

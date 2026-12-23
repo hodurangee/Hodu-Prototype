@@ -457,5 +457,18 @@
   const jump = parseInt(new URLSearchParams(root.location.search).get('stage'), 10);
   if (jump >= 1 && jump <= TOTAL) start(jump);
 
-  HS.app = { start, tap, get game() { return game; }, get level() { return level; }, get view() { return view; }, get inFlight() { return inFlight; } };
+  HS.platform.installWeb();
+
+  /** 휴대폰의 뒤로 가기. 처리했으면 true, 앱을 닫아도 되면 false */
+  function back() {
+    if (!$('game').hidden) {
+      if (!$('modal').hidden && game.status === 'playing') closeModal(); else showMenu();
+      return true;
+    }
+    if ($('modal').hidden) return false;
+    closeModal();
+    return true;
+  }
+
+  HS.app = { back, start, tap, get game() { return game; }, get level() { return level; }, get view() { return view; }, get inFlight() { return inFlight; } };
 })(globalThis);

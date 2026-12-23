@@ -23,5 +23,13 @@
       } catch (e) { /* 저장이 막힌 환경에서도 게임은 계속된다 */ }
     },
     vibrate(ms) { try { if (root.navigator.vibrate) root.navigator.vibrate(ms); } catch (e) { /* 미지원 */ } },
+    /** 웹 주소로 열렸을 때만: 홈 화면 설치 정보와 오프라인 실행을 켠다 */
+    installWeb() {
+      if (!/^https?:$/.test(root.location.protocol) || !('serviceWorker' in root.navigator)) return;
+      const link = document.createElement('link');
+      link.rel = 'manifest'; link.href = 'manifest.webmanifest';
+      document.head.append(link);
+      root.navigator.serviceWorker.register('sw.js').catch(() => { /* 개발 서버나 합본 파일에는 sw.js가 없을 수 있다 */ });
+    },
   };
 })(globalThis);
